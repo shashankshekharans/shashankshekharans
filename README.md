@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/hero-light-fan.webp" alt="A small hexagon on a pale ground pours a fan of light in cyan, white, amber and pink, with a bright band partway along the fan" width="100%">
+<img src="assets/hero-light-fan.webp" alt="I make brands hard to resist. Beside the line, a small hexagon pours a fan of light in cyan, white, amber and pink, with a bright band partway along the fan" width="100%">
 
-<sub><i>A still from the hero of my portfolio, which I'm still building. The hexagon turns one corner at a time, the colours roll through it, and a band of light travels out along the fan.</i></sub>
+<sub><i>The opening screen of my portfolio, which I'm still building. The last word changes with every turn of the hexagon (ignore, forget, resist, miss, copy, beat) while the colours roll through it and a band of light travels out along the fan.</i></sub>
 
 # Hi, I'm Shashank Shekhar.
 
@@ -25,11 +25,25 @@
 
 A good campaign idea rarely fails in the meeting where it is approved. It struggles later, in the middle: the event list nobody trusts, the billboard options that arrive as a spreadsheet, the stack of business cards on Monday morning, the footage scattered across phones and drives.
 
-I spend my days in marketing at AAJ Supply Chain Management, so that middle is where I live. I started building software to make it clearer: something a team can open, understand and actually use. Each project below began as one of those moments, and together they follow a campaign year from start to finish.
+I spend my days in marketing at AAJ Supply Chain Management, so that middle is where I live. I started building software to make it clearer: something a team can open, understand and actually use. Each project below began as one of those moments, and together they follow a campaign year from start to finish. Some are team tools that live in private repositories. They're marked, and I describe them here so the story stays whole.
 
 ---
 
-## 1. Before the calendar fills up: [Event Tracker](https://github.com/shashankshekharans/event-tracker)
+## 1. Reading the room: AAJ Socials
+
+<p><img src="https://img.shields.io/badge/repository-private-4B4F5C?style=flat-square" alt="Private repository"></p>
+
+**Before planning a single post, it helps to know what everyone else is saying.**
+
+AAJ Socials reads the public Instagram and LinkedIn posts of ten logistics competitors every morning and turns them into answers a marketing team can act on. It shows what each brand posts, which topics and formats earn more reaction than usual, and what changed since the previous period. It also says where AAJ can grow, with post ideas that each cite the real competitor posts behind them, and a month of planned posts on the days and hours competitors post most, with festivals marked. Every number is computed rather than guessed, and an executive briefing puts it in plain words for management. It runs on free tiers and sits behind a sign-in.
+
+<p align="center">
+  <img src="assets/aaj-socials-tour.webp" alt="The AAJ Socials product tour: ten competitors on two platforms, the morning briefing, where AAJ can grow, ideas backed by real posts and a month of planned posts" width="100%">
+</p>
+
+<p align="center"><sub>A silent preview of the 45-second product tour. Every screen in it is the real dashboard.</sub></p>
+
+## 2. Before the calendar fills up: [Event Tracker](https://github.com/shashankshekharans/event-tracker)
 
 **A promising event lands in the inbox. Then someone notices the brochure is from last year.**
 
@@ -41,7 +55,7 @@ Event Tracker gives the team a calendar it can question. Every listing traces it
 
 [Download the workbook](https://github.com/shashankshekharans/event-tracker/raw/main/docs/Event_Tracker.xlsx) · [Read how it works](https://github.com/shashankshekharans/event-tracker)
 
-## 2. Before the booking: [Billboard Planner](https://github.com/shashankshekharans/billboard-planner)
+## 3. Before the booking: [Billboard Planner](https://github.com/shashankshekharans/billboard-planner)
 
 **A media plan should show you the places, not just list them.**
 
@@ -53,7 +67,7 @@ Outdoor media is usually chosen from rows of coordinates, rates and WhatsApp pho
 
 [Explore the example plan](https://shashankshekharans.github.io/billboard-planner/#example) · [See how it works](https://github.com/shashankshekharans/billboard-planner)
 
-## 3. After the event: [AAJ Contact Scan](https://github.com/shashankshekharans/aaj-scan)
+## 4. After the event: [AAJ Contact Scan](https://github.com/shashankshekharans/aaj-scan)
 
 **The conversations were good. The follow-up shouldn't get lost in the cards.**
 
@@ -65,7 +79,9 @@ After a trade show, two hundred cards have to become contacts, and by card eight
 
 [Open the live app](https://aaj.contact-scan.workers.dev/) · [Read the project story](https://github.com/shashankshekharans/aaj-scan)
 
-## 4. Telling the story: AAJ social videos
+## 5. Telling the story: AAJ social videos
+
+<p><img src="https://img.shields.io/badge/repository-private-4B4F5C?style=flat-square" alt="Private repository"></p>
 
 **The footage existed. It just wasn't anywhere a team could find it.**
 
@@ -75,11 +91,23 @@ AAJ's warehouse and transport footage now lives in one video library, sorted by 
   <img src="assets/every-city-reel.webp" alt="The AAJ Swift Every City reel: a red AAJ Swift truck drives along a turning planet past Indian monuments, with city names landing in turn, and ends on a white AAJ Swift card with aajswift.com" width="360">
 </p>
 
-<p align="center"><sub>The library and its projects are private; this is a silent, shortened preview of the reel.</sub></p>
+<p align="center"><sub>A silent preview of the reel.</sub></p>
 
-## 5. What I'm building next
+## What's cooking: Brand Kosh
 
-The still at the top of this page is from my own portfolio, a design system built around a hexagon and the light it throws. The hexagon is the mark: cut into an S at exactly 30°, it becomes my logo. The site, its six pages and a few small games hidden in them are in progress in a private repository, and they will go public when they're ready.
+<p><img src="https://img.shields.io/badge/repository-private-4B4F5C?style=flat-square" alt="Private repository"></p>
+
+**Every brand team keeps a guideline PDF. Few people ever read one closely.**
+
+Brand Kosh (*kosh* is Sanskrit for treasury) is a lexicon of brand guidelines. I've catalogued about 3,600 of them, from 1963 to 2026 and from 110 countries. Each entry gives a short reading of how the brand works, then its exact specifications (colours, typefaces, logo rules, tone of voice), each cited to the page of the guide it came from, then a longer study. Ferrari's 2004 manual, for instance, came on a CD in Italian and English, and its page 32 admits that the origin of Ferrari red is uncertain. The first hundred entries are written; the site goes public once I've checked every one of them.
+
+<p align="center">
+  <img src="assets/brand-kosh-peek.webp" alt="A sneak peek of Brand Kosh: the Ferrari 2004 entry, with its reading, the trademark in a specimen frame and its typeface, in front of the home page of the lexicon" width="100%">
+</p>
+
+### Also on the stove
+
+The opening screen at the top of this page is from my own portfolio, a design system built around a hexagon and the light it throws. Cut into an S at exactly 30°, the hexagon becomes my logo. The site and a few small games inside it are in a private repository, and they will go public when they're ready.
 
 Different projects, same question: **what would make this easier for the person doing the work?**
 
@@ -90,7 +118,7 @@ Different projects, same question: **what would make this easier for the person 
 My starting point is a marketing problem: *Who needs this? What decision are they trying to make? What would get in their way?* Then I pick the tools that fit the answer, and I care as much about the words on the screen as the code behind them.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,tailwind,nodejs,cloudflare,sqlite,git&amp;perline=9" alt="TypeScript, Python, Next.js, React, Tailwind CSS, Node.js, Cloudflare, SQLite and Git">
+  <img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,astro,tailwind,nodejs,cloudflare,sqlite,git&amp;perline=10" alt="TypeScript, Python, Next.js, React, Astro, Tailwind CSS, Node.js, Cloudflare, SQLite and Git">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini">
