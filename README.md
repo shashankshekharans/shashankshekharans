@@ -165,256 +165,256 @@ The light fan at the top of this page is its opening screen. The hexagon in it i
 
 ```stl
 solid S_at_30_degrees
-facet normal 0 -1 0
+facet normal 0 -0.819 0.574
 outer loop
-vertex -69.28 -34 160
-vertex 138.56 -34 40
-vertex 138.56 -34 120
+vertex -69.3 70.5 324.7
+vertex 138.6 1.6 226.4
+vertex 138.6 47.5 292
 endloop
 endfacet
-facet normal 0 -1 0
+facet normal 0 -0.819 0.574
 outer loop
-vertex -69.28 -34 160
-vertex 138.56 -34 120
-vertex 0 -34 200
+vertex -69.3 70.5 324.7
+vertex 138.6 47.5 292
+vertex 0 93.4 357.5
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 0.819 -0.574
 outer loop
-vertex -69.28 34 160
-vertex 138.56 34 120
-vertex 138.56 34 40
+vertex -69.3 113.1 294.9
+vertex 138.6 90.1 262.1
+vertex 138.6 44.2 196.6
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 0.819 -0.574
 outer loop
-vertex -69.28 34 160
-vertex 0 34 200
-vertex 138.56 34 120
+vertex -69.3 113.1 294.9
+vertex 0 136 327.7
+vertex 138.6 90.1 262.1
 endloop
 endfacet
-facet normal -0.5 0 -0.866
+facet normal -0.5 -0.497 -0.709
 outer loop
-vertex -69.28 -34 160
-vertex -69.28 34 160
-vertex 138.56 34 40
+vertex -69.3 70.5 324.7
+vertex -69.3 113.1 294.9
+vertex 138.6 44.2 196.6
 endloop
 endfacet
-facet normal -0.5 0 -0.866
+facet normal -0.5 -0.497 -0.709
 outer loop
-vertex -69.28 -34 160
-vertex 138.56 34 40
-vertex 138.56 -34 40
-endloop
-endfacet
-facet normal 1 0 0
-outer loop
-vertex 138.56 -34 40
-vertex 138.56 34 40
-vertex 138.56 34 120
+vertex -69.3 70.5 324.7
+vertex 138.6 44.2 196.6
+vertex 138.6 1.6 226.4
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
-vertex 138.56 -34 40
-vertex 138.56 34 120
-vertex 138.56 -34 120
-endloop
-endfacet
-facet normal 0.5 0 0.866
-outer loop
-vertex 138.56 -34 120
-vertex 138.56 34 120
-vertex 0 34 200
-endloop
-endfacet
-facet normal 0.5 0 0.866
-outer loop
-vertex 138.56 -34 120
-vertex 0 34 200
-vertex 0 -34 200
-endloop
-endfacet
-facet normal -0.5 0 0.866
-outer loop
-vertex 0 -34 200
-vertex 0 34 200
-vertex -69.28 34 160
-endloop
-endfacet
-facet normal -0.5 0 0.866
-outer loop
-vertex 0 -34 200
-vertex -69.28 34 160
-vertex -69.28 -34 160
-endloop
-endfacet
-facet normal 0 -1 0
-outer loop
-vertex -138.56 -34 120
-vertex -138.56 -34 40
-vertex 138.56 -34 -120
-endloop
-endfacet
-facet normal 0 -1 0
-outer loop
-vertex -138.56 -34 120
-vertex 138.56 -34 -120
-vertex 138.56 -34 -40
-endloop
-endfacet
-facet normal 0 1 0
-outer loop
-vertex -138.56 34 120
-vertex 138.56 34 -120
-vertex -138.56 34 40
-endloop
-endfacet
-facet normal 0 1 0
-outer loop
-vertex -138.56 34 120
-vertex 138.56 34 -40
-vertex 138.56 34 -120
-endloop
-endfacet
-facet normal -1 0 0
-outer loop
-vertex -138.56 -34 120
-vertex -138.56 34 120
-vertex -138.56 34 40
-endloop
-endfacet
-facet normal -1 0 0
-outer loop
-vertex -138.56 -34 120
-vertex -138.56 34 40
-vertex -138.56 -34 40
-endloop
-endfacet
-facet normal -0.5 0 -0.866
-outer loop
-vertex -138.56 -34 40
-vertex -138.56 34 40
-vertex 138.56 34 -120
-endloop
-endfacet
-facet normal -0.5 0 -0.866
-outer loop
-vertex -138.56 -34 40
-vertex 138.56 34 -120
-vertex 138.56 -34 -120
+vertex 138.6 1.6 226.4
+vertex 138.6 44.2 196.6
+vertex 138.6 90.1 262.1
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
-vertex 138.56 -34 -120
-vertex 138.56 34 -120
-vertex 138.56 34 -40
+vertex 138.6 1.6 226.4
+vertex 138.6 90.1 262.1
+vertex 138.6 47.5 292
+endloop
+endfacet
+facet normal 0.5 0.497 0.709
+outer loop
+vertex 138.6 47.5 292
+vertex 138.6 90.1 262.1
+vertex 0 136 327.7
+endloop
+endfacet
+facet normal 0.5 0.497 0.709
+outer loop
+vertex 138.6 47.5 292
+vertex 0 136 327.7
+vertex 0 93.4 357.5
+endloop
+endfacet
+facet normal -0.5 0.497 0.709
+outer loop
+vertex 0 93.4 357.5
+vertex 0 136 327.7
+vertex -69.3 113.1 294.9
+endloop
+endfacet
+facet normal -0.5 0.497 0.709
+outer loop
+vertex 0 93.4 357.5
+vertex -69.3 113.1 294.9
+vertex -69.3 70.5 324.7
+endloop
+endfacet
+facet normal 0 -0.819 0.574
+outer loop
+vertex -138.6 47.5 292
+vertex -138.6 1.6 226.4
+vertex 138.6 -90.1 95.4
+endloop
+endfacet
+facet normal 0 -0.819 0.574
+outer loop
+vertex -138.6 47.5 292
+vertex 138.6 -90.1 95.4
+vertex 138.6 -44.2 160.9
+endloop
+endfacet
+facet normal 0 0.819 -0.574
+outer loop
+vertex -138.6 90.1 262.1
+vertex 138.6 -47.5 65.5
+vertex -138.6 44.2 196.6
+endloop
+endfacet
+facet normal 0 0.819 -0.574
+outer loop
+vertex -138.6 90.1 262.1
+vertex 138.6 -1.6 131.1
+vertex 138.6 -47.5 65.5
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex -138.6 47.5 292
+vertex -138.6 90.1 262.1
+vertex -138.6 44.2 196.6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex -138.6 47.5 292
+vertex -138.6 44.2 196.6
+vertex -138.6 1.6 226.4
+endloop
+endfacet
+facet normal -0.5 -0.497 -0.709
+outer loop
+vertex -138.6 1.6 226.4
+vertex -138.6 44.2 196.6
+vertex 138.6 -47.5 65.5
+endloop
+endfacet
+facet normal -0.5 -0.497 -0.709
+outer loop
+vertex -138.6 1.6 226.4
+vertex 138.6 -47.5 65.5
+vertex 138.6 -90.1 95.4
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
-vertex 138.56 -34 -120
-vertex 138.56 34 -40
-vertex 138.56 -34 -40
+vertex 138.6 -90.1 95.4
+vertex 138.6 -47.5 65.5
+vertex 138.6 -1.6 131.1
 endloop
 endfacet
-facet normal 0.5 0 0.866
+facet normal 1 0 0
 outer loop
-vertex 138.56 -34 -40
-vertex 138.56 34 -40
-vertex -138.56 34 120
+vertex 138.6 -90.1 95.4
+vertex 138.6 -1.6 131.1
+vertex 138.6 -44.2 160.9
 endloop
 endfacet
-facet normal 0.5 0 0.866
+facet normal 0.5 0.497 0.709
 outer loop
-vertex 138.56 -34 -40
-vertex -138.56 34 120
-vertex -138.56 -34 120
+vertex 138.6 -44.2 160.9
+vertex 138.6 -1.6 131.1
+vertex -138.6 90.1 262.1
 endloop
 endfacet
-facet normal 0 -1 0
+facet normal 0.5 0.497 0.709
 outer loop
-vertex -138.56 -34 -40
-vertex -138.56 -34 -120
-vertex 0 -34 -200
+vertex 138.6 -44.2 160.9
+vertex -138.6 90.1 262.1
+vertex -138.6 47.5 292
 endloop
 endfacet
-facet normal 0 -1 0
+facet normal 0 -0.819 0.574
 outer loop
-vertex -138.56 -34 -40
-vertex 0 -34 -200
-vertex 69.28 -34 -160
+vertex -138.6 -44.2 160.9
+vertex -138.6 -90.1 95.4
+vertex 0 -136 29.8
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 -0.819 0.574
 outer loop
-vertex -138.56 34 -40
-vertex 0 34 -200
-vertex -138.56 34 -120
+vertex -138.6 -44.2 160.9
+vertex 0 -136 29.8
+vertex 69.3 -113.1 62.6
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 0.819 -0.574
 outer loop
-vertex -138.56 34 -40
-vertex 69.28 34 -160
-vertex 0 34 -200
+vertex -138.6 -1.6 131.1
+vertex 0 -93.4 0
+vertex -138.6 -47.5 65.5
+endloop
+endfacet
+facet normal 0 0.819 -0.574
+outer loop
+vertex -138.6 -1.6 131.1
+vertex 69.3 -70.5 32.8
+vertex 0 -93.4 0
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
-vertex -138.56 -34 -40
-vertex -138.56 34 -40
-vertex -138.56 34 -120
+vertex -138.6 -44.2 160.9
+vertex -138.6 -1.6 131.1
+vertex -138.6 -47.5 65.5
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
-vertex -138.56 -34 -40
-vertex -138.56 34 -120
-vertex -138.56 -34 -120
+vertex -138.6 -44.2 160.9
+vertex -138.6 -47.5 65.5
+vertex -138.6 -90.1 95.4
 endloop
 endfacet
-facet normal -0.5 0 -0.866
+facet normal -0.5 -0.497 -0.709
 outer loop
-vertex -138.56 -34 -120
-vertex -138.56 34 -120
-vertex 0 34 -200
+vertex -138.6 -90.1 95.4
+vertex -138.6 -47.5 65.5
+vertex 0 -93.4 0
 endloop
 endfacet
-facet normal -0.5 0 -0.866
+facet normal -0.5 -0.497 -0.709
 outer loop
-vertex -138.56 -34 -120
-vertex 0 34 -200
-vertex 0 -34 -200
+vertex -138.6 -90.1 95.4
+vertex 0 -93.4 0
+vertex 0 -136 29.8
 endloop
 endfacet
-facet normal 0.5 0 -0.866
+facet normal 0.5 -0.497 -0.709
 outer loop
-vertex 0 -34 -200
-vertex 0 34 -200
-vertex 69.28 34 -160
+vertex 0 -136 29.8
+vertex 0 -93.4 0
+vertex 69.3 -70.5 32.8
 endloop
 endfacet
-facet normal 0.5 0 -0.866
+facet normal 0.5 -0.497 -0.709
 outer loop
-vertex 0 -34 -200
-vertex 69.28 34 -160
-vertex 69.28 -34 -160
+vertex 0 -136 29.8
+vertex 69.3 -70.5 32.8
+vertex 69.3 -113.1 62.6
 endloop
 endfacet
-facet normal 0.5 0 0.866
+facet normal 0.5 0.497 0.709
 outer loop
-vertex 69.28 -34 -160
-vertex 69.28 34 -160
-vertex -138.56 34 -40
+vertex 69.3 -113.1 62.6
+vertex 69.3 -70.5 32.8
+vertex -138.6 -1.6 131.1
 endloop
 endfacet
-facet normal 0.5 0 0.866
+facet normal 0.5 0.497 0.709
 outer loop
-vertex 69.28 -34 -160
-vertex -138.56 34 -40
-vertex -138.56 -34 -40
+vertex 69.3 -113.1 62.6
+vertex -138.6 -1.6 131.1
+vertex -138.6 -44.2 160.9
 endloop
 endfacet
 endsolid S_at_30_degrees
