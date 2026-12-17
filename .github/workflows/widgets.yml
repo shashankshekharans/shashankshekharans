@@ -1,0 +1,47 @@
+# Redraws the live pictures on my profile every day and keeps them on the "output" branch.
+name: Profile widgets
+
+on:
+  schedule:
+    - cron: "40 1 * * *" # 07:10 in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/widgets.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: widgets
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Hexagon calendar and rhythm
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/widgets.mjs dist
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#121522&color_dots=#E9E6EB,#FDB95A,#F88A4A,#F2559B,#5CCBE6
+            dist/snake-dark.svg?color_snake=#F6F4F5&color_dots=#20242F,#FDB95A,#F88A4A,#F2559B,#5CCBE6
+
+      - name: Publish to the output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Redraw profile widgets"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
