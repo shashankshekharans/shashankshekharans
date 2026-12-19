@@ -1,23 +1,26 @@
-// Draws two pictures for my profile in the colours of my portfolio:
+// Draws three pictures for my profile in the colours of my portfolio:
 //   hex-calendar  the last 14 weeks of contributions as hexagons
 //   rhythm        my streak, the hours I commit at and the languages I write in
+//   shooter       a self-playing round of my portfolio's game over the last 12 months (shooter.mjs)
 // Run by .github/workflows/widgets.yml every day. No dependencies.
 //   node scripts/widgets.mjs <output folder>
 import { mkdirSync, writeFileSync } from "node:fs";
+import { drawShooter } from "./shooter.mjs";
 
 const USER = "shashankshekharans";
 const WEEKS = 14;
 const out = process.argv[2] ?? "dist";
 const token = process.env.GITHUB_TOKEN;
 
-/** every day of the last year as { date, count }, oldest first */
+/** every day of the last year as { date, count, level }, oldest first; level is GitHub's own 0 to 4 */
+const LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"];
 async function calendar() {
   if (token) {
     const res = await fetch("https://api.github.com/graphql", {
       method: "POST",
       headers: { authorization: `bearer ${token}`, "content-type": "application/json", "user-agent": "profile-widgets" },
       body: JSON.stringify({
-        query: `{ user(login: "${USER}") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }`,
+        query: `{ user(login: "${USER}") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel } } } } } }`,
       }),
     });
     const json = await res.json();
@@ -25,14 +28,14 @@ async function calendar() {
     if (!cal) throw new Error(`GitHub did not return a calendar: ${JSON.stringify(json).slice(0, 300)}`);
     return {
       total: cal.totalContributions,
-      days: cal.weeks.flatMap((w) => w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount }))),
+      days: cal.weeks.flatMap((w) => w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount, level: LEVELS.indexOf(d.contributionLevel) }))),
     };
   }
   // without a token (a run on my own machine), read the public calendar page
   const html = await (await fetch(`https://github.com/users/${USER}/contributions`)).text();
   const counts = new Map([...html.matchAll(/for="(contribution-day-component-[\d-]+)"[^>]*>(\d+|No) contribution/g)].map((m) => [m[1], m[2] === "No" ? 0 : +m[2]]));
-  const days = [...html.matchAll(/data-date="([\d-]+)" id="([^"]+)"/g)]
-    .map((m) => ({ date: m[1], count: counts.get(m[2]) ?? 0 }))
+  const days = [...html.matchAll(/data-date="([\d-]+)" id="([^"]+)"(?: data-level="(\d)")?/g)]
+    .map((m) => ({ date: m[1], count: counts.get(m[2]) ?? 0, level: m[3] ? +m[3] : undefined }))
     .sort((a, b) => a.date.localeCompare(b.date));
   if (days.length < 300) throw new Error("Could not read the public calendar");
   return { total: days.reduce((s, d) => s + d.count, 0), days };
@@ -172,6 +175,7 @@ mkdirSync(out, { recursive: true });
 for (const theme of ["light", "dark"]) {
   writeFileSync(`${out}/hex-calendar-${theme}.svg`, draw(theme));
   writeFileSync(`${out}/rhythm-${theme}.svg`, drawRhythm(theme));
+  writeFileSync(`${out}/shooter-${theme}.svg`, drawShooter(days, theme));
 }
 console.log(`${total} contributions, ${shown.length} weeks drawn, busiest ${best.date} (${best.count})`);
 console.log(`streak ${streak} (longest ${longest}), peak hour ${clock(peak)}, ${hours.reduce((a, b) => a + b, 0)} commits read, languages ${topLangs.map((l) => l[0]).join(", ")}`);

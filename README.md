@@ -468,8 +468,14 @@ Redrawn every morning. Much of my work sits in private repositories, which GitHu
 </p>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/output/shooter-dark.svg"><img src="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/output/shooter-light.svg" alt="Prism Run, the side-scrolling shooter from my portfolio, played over my last 12 months on GitHub. Each day I contributed is an enemy, tougher on busier days. The score counts up my contributions" width="100%"></picture>
+</p>
+<p align="center"><sub>Prism Run, the game on my portfolio's home page, flown over my last 12 months. Busier days send tougher enemies.</sub></p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/output/snake-light.svg" alt="A snake eating its way through my year of contributions" width="100%"></picture>
 </p>
+<p align="center"><sub>The same 12 months, eaten by the classic snake.</sub></p>
 
 <div align="center">
 
