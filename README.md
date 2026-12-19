@@ -110,8 +110,10 @@ Outdoor media is usually chosen from rows of coordinates, rates and WhatsApp pho
 After a trade show, two hundred cards have to become contacts. By card eighty, a `0` becomes an `O`. Contact Scan lets the team photograph the stack on a phone. AI reads each card, cross-checks it against the printed text and flags anything uncertain in plain language. A person approves every contact before it goes into a HubSpot-ready list. I tested every candidate model on 20 hard, real cards and counted the errors that would have slipped through unflagged. The two engines in use made none.
 
 <p align="center">
-  <a href="https://github.com/shashankshekharans/aaj-scan"><img src="https://raw.githubusercontent.com/shashankshekharans/aaj-scan/main/docs/assets/contact-scan-demo.webp" alt="AAJ Contact Scan on a phone: a synthetic card is read, the uncertain details are flagged, then the contact is approved and exported" width="320"></a>
+  <a href="https://github.com/shashankshekharans/aaj-scan"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/scan-film.avif"><img src="assets/scan-film.webp" alt="The AAJ Scan launch film. So we built AAJ Scan: snap the card, AI reads every line, it asks when it is not sure, you approve, then one tap gives a HubSpot CSV. Checked, not guessed." width="100%"></picture></a>
 </p>
+
+<p align="center"><sub>Part of the 37-second launch film. <a href="https://github.com/shashankshekharans/aaj-scan/blob/main/docs/assets/aaj-scan-launch.mp4">Watch all of it with sound</a>.</sub></p>
 
 [Open the live app](https://aaj.contact-scan.workers.dev/) · [Read the project story](https://github.com/shashankshekharans/aaj-scan)
 
@@ -128,14 +130,17 @@ AAJ's warehouse and transport footage now lives in one library of about 900 clip
     <td colspan="3"><img src="assets/video-library.webp" alt="The AAJ Video Asset Library in a browser: warehouse, transport, AI and 3D footage in a side menu, with B-roll collages of warehouses and racks shown as cards with scores, tags and a shortlist of three" width="100%"></td>
   </tr>
   <tr>
+    <td colspan="3"><b>From the library to the feed.</b> The library holds the raw material: warehouse footage, 3D renders, brand graphics and music. Claude helps write each script and build the scenes. Higgsfield and Gemini make the AI images and music. Blender renders anything that needs real 3D. HyperFrames turns it all into motion timed to the beat, then exports the finished reel. These three came out of it.</td>
+  </tr>
+  <tr>
     <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-every-city.avif"><img src="assets/reel-every-city.webp" alt="Every City, an AAJ Swift reel: a red truck drives along a turning planet past Indian monuments while city names land in turn" width="100%"></picture></td>
     <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-clock-and-road.avif"><img src="assets/reel-clock-and-road.webp" alt="Your Customer Is Counting, an AAJ Swift reel: a wristwatch whose strap is a road, with a truck driving along it as the hours pass" width="100%"></picture></td>
     <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-life-of-an-order.avif"><img src="assets/reel-life-of-an-order.webp" alt="The Life of an Order, an AAJ reel: a box travels from the rack along the conveyor to the dock in a photoreal 3D warehouse" width="100%"></picture></td>
   </tr>
   <tr>
-    <td align="center"><b>Every City</b><br>The planet turns. Each city lands on the beat.</td>
-    <td align="center"><b>Your Customer Is Counting</b><br>The watch strap is the road.</td>
-    <td align="center"><b>The Life of an Order</b><br>A whole warehouse, built in 3D.</td>
+    <td align="center"><b>Every City</b><br>The planet turns. Each city lands on the beat.<br><sub>HyperFrames · Gemini images · Higgsfield music</sub></td>
+    <td align="center"><b>Your Customer Is Counting</b><br>The watch strap is the road.<br><sub>HyperFrames · flat vector, no footage</sub></td>
+    <td align="center"><b>The Life of an Order</b><br>A whole warehouse, built in 3D.<br><sub>Blender, modelled by Claude · HyperFrames</sub></td>
   </tr>
 </table>
 
@@ -440,13 +445,14 @@ I start with a marketing problem: *Who needs this? What decision are they trying
   <img src="https://img.shields.io/badge/Canva-00A5AD?style=flat-square" alt="Canva">
   <img src="https://img.shields.io/badge/HubSpot-FF5C35?style=flat-square&amp;logo=hubspot&amp;logoColor=white" alt="HubSpot">
   <img src="https://img.shields.io/badge/HyperFrames-4B4F5C?style=flat-square" alt="HyperFrames">
+  <img src="https://img.shields.io/badge/Higgsfield-D1FE17?style=flat-square" alt="Higgsfield">
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel">
 </p>
 
-Most of it begins as one line in a notebook. I think it through with Claude and GPT, connected over MCP to the tool that suits the job. Here are four of those lines with what they turned into.
+Most of it begins as one line in a notebook. I think it through with Claude and GPT, connected over MCP to the tool that suits the job. Here are five of those lines with what they turned into.
 
 <p align="center">
-  <picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/idea-to-finished-work.avif"><img src="assets/idea-to-finished-work.webp" alt="An idea goes into a hexagon with Claude and GPT beside it. Light pours out through one of four tools and lands as finished work: Canva makes a carousel on where a late shipment loses its hours, Blender makes The Life of an Order, HyperFrames makes Every City and HubSpot receives two hundred scanned business cards" width="100%"></picture>
+  <picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/idea-to-finished-work.avif"><img src="assets/idea-to-finished-work.webp" alt="An idea goes into a hexagon with Claude and GPT beside it. Light pours out through one of five tools and lands as finished work: Canva makes a carousel on where a late shipment loses its hours, Blender makes The Life of an Order, HyperFrames makes Every City, Higgsfield makes three video ads that sell warehousing to a busy founder and HubSpot receives two hundred business cards read by AAJ Scan" width="100%"></picture>
 </p>
 
 ## On GitHub lately
