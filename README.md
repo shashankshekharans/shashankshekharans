@@ -33,13 +33,13 @@ I spend my days in marketing at AAJ Supply Chain Management, so that middle is w
 
 **Before planning a single post, it helps to know what everyone else is saying.**
 
-Every morning AAJ Socials reads the public Instagram and LinkedIn posts of ten logistics competitors. It shows what each brand posts, which topics and formats earn more reaction than usual and what changed since the last period. Then it gets practical. It points out where AAJ can grow, suggests post ideas that cite the real competitor posts behind them and lays out a month of planned posts on the days and hours competitors post most. Every number is computed. An executive briefing puts it all in plain words for management.
+Every morning AAJ Socials reads the public Instagram and LinkedIn posts of nine logistics competitors. It shows what each brand posts, which topics and formats earn more reaction than usual and what changed since the last period. Then it gets practical. It points out where AAJ can grow, suggests post ideas that cite the real competitor posts behind them and lays out a month of planned posts on the days and hours competitors post most. Every number is computed. An executive briefing puts it all in plain words for management.
 
 <p align="center">
-  <picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/socials-tour.avif"><img src="assets/socials-tour.webp" alt="The AAJ Socials product tour: ten competitors on two platforms, the morning briefing, where AAJ can grow, ideas backed by real posts and a month of planned posts" width="100%"></picture>
+  <picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/socials-tour.avif"><img src="assets/socials-tour.webp" alt="The AAJ Socials product film: a moving wall of real competitor posts sorts itself into a chart by topic, then the morning briefing, ideas backed by real posts, a month of planned posts and AAJ growing from 17 to 21 posts every four weeks" width="100%"></picture>
 </p>
 
-<p align="center"><sub>The 45-second product tour, without the sound. Every screen in it is the real dashboard.</sub></p>
+<p align="center"><sub>The one-minute product film, without the sound. Every post and screen in it is real.</sub></p>
 
 ## 2. Before the calendar fills up: [Event Tracker](https://github.com/shashankshekharans/event-tracker)
 
@@ -130,7 +130,7 @@ AAJ's warehouse and transport footage now lives in one library of about 900 clip
     <td colspan="3"><img src="assets/video-library.webp" alt="The AAJ Video Asset Library in a browser: warehouse, transport, AI and 3D footage in a side menu, with B-roll collages of warehouses and racks shown as cards with scores, tags and a shortlist of three" width="100%"></td>
   </tr>
   <tr>
-    <td colspan="3"><b>From the library to the feed.</b> The library holds the raw material: warehouse footage, 3D renders, brand graphics and music. Claude helps write each script and build the scenes. Higgsfield and Gemini make the AI images and music. Blender renders anything that needs real 3D. HyperFrames turns it all into motion timed to the beat, then exports the finished reel. These three came out of it.</td>
+    <td colspan="3"><b>From the library to the feed.</b> The library holds the raw material: warehouse footage, 3D renders, brand graphics and music. Claude helps write each script and build the scenes. Higgsfield and Gemini make the AI images and music. Blender renders anything that needs real 3D. HyperFrames turns it into motion timed to the beat, then exports the finished reel. A few reels skip it and are built frame by frame in code. These six came out of it.</td>
   </tr>
   <tr>
     <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-every-city.avif"><img src="assets/reel-every-city.webp" alt="Every City, an AAJ Swift reel: a red truck drives along a turning planet past Indian monuments while city names land in turn" width="100%"></picture></td>
@@ -141,6 +141,16 @@ AAJ's warehouse and transport footage now lives in one library of about 900 clip
     <td align="center"><b>Every City</b><br>The planet turns. Each city lands on the beat.<br><sub>HyperFrames · Gemini images · Higgsfield music</sub></td>
     <td align="center"><b>Your Customer Is Counting</b><br>The watch strap is the road.<br><sub>HyperFrames · flat vector, no footage</sub></td>
     <td align="center"><b>The Life of an Order</b><br>A whole warehouse, built in 3D.<br><sub>Blender, modelled by Claude · HyperFrames</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-before-the-shutters-close.avif"><img src="assets/reel-before-the-shutters-close.webp" alt="Before the Shutters Close, an AAJ Swift reel: a paper pop-up book turns its pages as a decorated truck leaves the dispatch dock, clears the check post at night and reaches the store before closing time" width="100%"></picture></td>
+    <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-merry-christmas.avif"><img src="assets/reel-merry-christmas.webp" alt="Merry Christmas, an AAJ Swift reel in pixel art: Santa drives a red truck past snowy mountains, waves from the cab, then the scene turns into a knitted Christmas card" width="100%"></picture></td>
+    <td width="33%"><picture><source type="image/avif" srcset="https://raw.githubusercontent.com/shashankshekharans/shashankshekharans/main/assets/reel-behind-every-gift.avif"><img src="assets/reel-behind-every-gift.webp" alt="The Hands Behind Every Gift, an AAJ reel: warehouse teams pick, pack and send parcels, then a thank-you to the people of AAJ" width="100%"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Before the Shutters Close</b><br>A delivery told as a pop-up book.<br><sub>HyperFrames · Three.js paper world</sub></td>
+    <td align="center"><b>Merry Christmas</b><br>Santa takes the truck this year.<br><sub>Pixel art and music, both made in code</sub></td>
+    <td align="center"><b>The Hands Behind Every Gift</b><br>A thank-you to the people who pack them.<br><sub>Real footage from the library · edited in Python</sub></td>
   </tr>
 </table>
 
